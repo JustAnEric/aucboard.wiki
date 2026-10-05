@@ -1,0 +1,1 @@
+Aucboard is currently non-configurable. More configurability will come soon.
